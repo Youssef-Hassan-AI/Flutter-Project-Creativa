@@ -268,3 +268,22 @@ Included tests (`test/widget_test.dart`):
 - `CartCubit` subtotal, discount, total, and clear logic
 - `ShopVibeApp` splash branding and navigation to onboarding
 - `OffersCarousel` narrow-viewport overflow regression test (`360px` width)
+
+## Team Members
+
+| Name | Role |
+|---|---|
+| Mohamed Elhussein | Team Leader |
+| Youssef Hassan | Team Member |
+| Ahmed Elhusiny | Team Member |
+| Manar Eleslam | Team Member |
+| Mariam Tarek | Team Member |
+| Najat Mohamed | Team Member |
+
+
+
+
+
+
+
+
